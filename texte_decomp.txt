@@ -1,0 +1,1 @@
+Le codage de Huffman est un algorithme de compression sans perte inventé par David Albert Huffman en 1952. Il est utilisé dans de nombreux formats de fichiers.
